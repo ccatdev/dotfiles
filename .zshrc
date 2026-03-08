@@ -74,7 +74,7 @@ ZSH_CUSTOM=$HOME/.zsh
 # Custom plugins may be added to $ZSH_CUSTOM/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
-plugins=(zoxide eza colored-man-pages zsh-syntax-highlighting zsh-autosuggestions thefuck)
+plugins=(zoxide eza fzf colored-man-pages zsh-syntax-highlighting zsh-autosuggestions thefuck)
 
 source $ZSH/oh-my-zsh.sh
 
